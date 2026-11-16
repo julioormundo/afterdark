@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indicação recebida | AFTERDARK</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <script src="scripts/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">AFTER<span>DARK</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+            <a href="index.html">Início</a><a href="index.html#explorar">Explorar</a><a class="active" href="form.html">Comunidade</a><a href="about.html">Sobre</a>
+        </nav>
+    </header>
+    <main class="page-main result-main">
+        <section class="result-card">
+            <p class="eyebrow">TRANSMISSÃO RECEBIDA</p>
+            <div class="result-icon" aria-hidden="true">✓</div>
+            <h1>Você deixou <span>sua marca.</span></h1>
+            <p class="result-lead" id="resultMessage">Os dados enviados pelo formulário aparecerão abaixo.</p>
+            <div class="submitted-data" id="submittedData" aria-live="polite">
+                <p>Carregando informações...</p>
+            </div>
+            <p class="privacy-note">Demonstração acadêmica: os dados são lidos da URL pelo JavaScript. Nenhuma informação é armazenada em servidor.</p>
+            <a class="button button-primary" href="form.html">Enviar outra indicação <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="footer-logo" href="index.html">AFTERDARK</a><p>Um projeto acadêmico sobre o universo do terror.</p><span>© <span id="currentYear">2026</span> AFTERDARK</span></footer>
+</body>
+</html>

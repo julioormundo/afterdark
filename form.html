@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidade | AFTERDARK</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <script src="scripts/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">AFTER<span>DARK</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+            <a href="index.html">Início</a><a href="index.html#explorar">Explorar</a><a class="active" href="form.html">Comunidade</a><a href="about.html">Sobre</a>
+        </nav>
+    </header>
+    <main class="page-main">
+        <section class="page-heading"><p class="eyebrow">COMUNIDADE AFTERDARK</p><h1>Deixe sua <span>marca.</span></h1><p>Conte pra gente qual universo sombrio merece sua atenção.</p></section>
+        <section class="form-layout">
+            <div class="form-aside"><span class="aside-symbol">✳</span><h2>Todo fã de terror tem uma história.</h2><p>Preencha o formulário para compartilhar sua indicação com a comunidade.</p><div class="aside-note">ESTAMOS OUVINDO. MESMO NO ESCURO.</div></div>
+            <form class="feedback-form" id="feedbackForm" action="formAction.html" method="get">
+                <div class="form-field"><label for="nome">Nome completo <span>*</span></label><input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required minlength="3" maxlength="60" pattern="[A-Za-zÀ-ÿ ]{3,60}" title="Use pelo menos 3 letras. Não utilize números."><small class="field-hint">Mínimo de 3 letras. Apenas letras e espaços.</small></div>
+                <div class="form-field"><label for="email">E-mail <span>*</span></label><input type="email" id="email" name="email" placeholder="voce@exemplo.com" required maxlength="100"></div>
+                <div class="form-field"><label for="tipo">Qual conteúdo você quer indicar? <span>*</span></label><select id="tipo" name="tipo" required><option value="">Selecione uma categoria</option><option value="Filme">Filme</option><option value="Jogo">Jogo</option><option value="Série">Série</option></select></div>
+                <div class="form-field"><label for="titulo">Nome da obra <span>*</span></label><input type="text" id="titulo" name="titulo" placeholder="Ex.: A Bruxa, Silent Hill..." required minlength="2" maxlength="80"></div>
+                <fieldset class="form-field rating-field"><legend>Sua avaliação <span>*</span></legend><div class="rating-options"><label><input type="radio" name="avaliacao" value="1 - Não gostei" required><span>1</span></label><label><input type="radio" name="avaliacao" value="2 - Regular"><span>2</span></label><label><input type="radio" name="avaliacao" value="3 - Bom"><span>3</span></label><label><input type="radio" name="avaliacao" value="4 - Muito bom"><span>4</span></label><label><input type="radio" name="avaliacao" value="5 - Obra-prima"><span>5</span></label></div><small class="field-hint">De 1 (não gostei) a 5 (obra-prima).</small></fieldset>
+                <div class="form-field"><label for="comentario">Por que você recomenda? <span>*</span></label><textarea id="comentario" name="comentario" rows="5" placeholder="Sem spoilers, hein..." required minlength="10" maxlength="500"></textarea><small class="field-hint">Escreva entre 10 e 500 caracteres.</small></div>
+                <label class="checkbox-line"><input type="checkbox" id="termos" name="termos" value="Aceito" required><span>Confirmo que as informações são verdadeiras. <b>*</b></span></label>
+                <p class="required-note">* Campos obrigatórios.</p>
+                <button class="button button-primary submit-button" type="submit">Enviar indicação <span aria-hidden="true">→</span></button>
+                <p class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="footer-logo" href="index.html">AFTERDARK</a><p>Um projeto acadêmico sobre o universo do terror.</p><span>© <span id="currentYear">2026</span> AFTERDARK</span></footer>
+</body>
+</html>
